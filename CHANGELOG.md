@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.8 (2026-12-30)
+
+### Changes
+
+* show boxx v0.5.1 in the title bar
+
 ## 0.1.7 (2026-12-30)
 
 ### Changes
